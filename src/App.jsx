@@ -297,7 +297,7 @@ function PlayScreen({ level, questions, questionIndex, feedback, onAnswer, onNex
       </div>
 
       {feedback && (
-        <div className={`<think>edback ${feedback.correct ? "correct" : "wrong"}`}>
+        <div className={`feedback ${feedback.correct ? "correct" : "wrong"}`}>
           <span className="feedback-emoji">{feedback.emoji}</span>
           <div className="feedback-content">
             {feedback.correct ? (
